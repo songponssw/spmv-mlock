@@ -1,0 +1,210 @@
+# started on Sat Nov  8 23:38:27 2025
+
+10068,,iTLB-loads,36515338656,100.00,,
+1709,,iTLB-load-misses,36515338656,100.00,16.97,of all iTLB cache accesses
+./bin/run_exectime,/home/thor/hdd/benchmarks/Belcastro/human_gene1/human_gene1.mtx,26581,26631,26654,26730,26630,26607,26747,26699,26626,26925,0.091807,0,1,10
+# started on Sat Nov  8 23:39:03 2025
+
+2791,,page-faults,36092095786,100.00,,
+2791,,minor-faults,36092095786,100.00,,
+0,,major-faults,36092095786,100.00,,
+./bin/run_exectime,/home/thor/hdd/benchmarks/Belcastro/human_gene1/human_gene1.mtx,26350,26218,26288,26072,26174,26329,26186,26238,26265,26291,0.090827,0,1,10
+# started on Sat Nov  8 23:39:39 2025
+
+2477597551,,LLC-loads,36645138345,100.00,,
+93352511,,LLC-load-misses,36645138345,100.00,3.77,of all LL-cache accesses
+./bin/run_exectime,/home/thor/hdd/benchmarks/Belcastro/human_gene1/human_gene1.mtx,26378,26529,26456,26459,26479,26705,26540,26427,26427,26531,0.091387,0,1,10
+# started on Sat Nov  8 23:40:16 2025
+
+94911072482,,dTLB-loads,35993581438,100.00,,
+20252,,dTLB-load-misses,35993581438,100.00,0.00,of all dTLB cache accesses
+./bin/run_exectime,/home/thor/hdd/benchmarks/Belcastro/human_gene1/human_gene1.mtx,26148,26155,26222,26180,26100,26230,26079,26106,26118,26119,0.091397,0,1,10
+# started on Sat Nov  8 23:40:52 2025
+
+30176,,iTLB-loads,37886011150,100.00,,
+5838,,iTLB-load-misses,37886011150,100.00,19.35,of all iTLB cache accesses
+./bin/run_exectime,/home/thor/hdd/benchmarks/Janna/Transport/Transport.mtx,20216,20096,20078,19954,20034,20177,20038,20176,20084,20076,0.073423,0,1,10
+# started on Sat Nov  8 23:41:30 2025
+
+8067,,page-faults,37899800593,100.00,,
+8067,,minor-faults,37899800593,100.00,,
+0,,major-faults,37899800593,100.00,,
+./bin/run_exectime,/home/thor/hdd/benchmarks/Janna/Transport/Transport.mtx,20238,20081,20108,19957,20066,20100,20258,20155,19995,20134,0.074088,0,1,10
+# started on Sat Nov  8 23:42:08 2025
+
+146146191,,LLC-loads,37887816592,100.00,,
+106430200,,LLC-load-misses,37887816592,100.00,72.82,of all LL-cache accesses
+./bin/run_exectime,/home/thor/hdd/benchmarks/Janna/Transport/Transport.mtx,20126,20009,20008,20182,20101,20102,19924,20015,20090,20124,0.073386,0,1,10
+# started on Sat Nov  8 23:42:46 2025
+
+113771416610,,dTLB-loads,37875440809,100.00,,
+5408929,,dTLB-load-misses,37875440809,100.00,0.00,of all dTLB cache accesses
+./bin/run_exectime,/home/thor/hdd/benchmarks/Janna/Transport/Transport.mtx,20169,20037,19955,20183,20140,20013,19888,20079,20010,19878,0.073961,0,1,10
+# started on Sat Nov  8 23:43:24 2025
+
+7509,,iTLB-loads,25141948774,100.00,,
+854,,iTLB-load-misses,25141948774,100.00,11.37,of all iTLB cache accesses
+./bin/run_exectime,/home/thor/hdd/benchmarks/Belcastro/human_gene2/human_gene2.mtx,18978,18928,18969,19082,19040,18963,18995,18949,18940,19048,0.06738,0,1,10
+# started on Sat Nov  8 23:43:49 2025
+
+2572,,page-faults,25292603105,100.00,,
+2572,,minor-faults,25292603105,100.00,,
+0,,major-faults,25292603105,100.00,,
+./bin/run_exectime,/home/thor/hdd/benchmarks/Belcastro/human_gene2/human_gene2.mtx,19280,19149,19230,18970,19178,19189,19120,19175,19122,19163,0.067094,0,1,10
+# started on Sat Nov  8 23:44:14 2025
+
+518576031,,LLC-loads,25202102184,100.00,,
+63279225,,LLC-load-misses,25202102184,100.00,12.20,of all LL-cache accesses
+./bin/run_exectime,/home/thor/hdd/benchmarks/Belcastro/human_gene2/human_gene2.mtx,19072,19046,19148,19108,19037,19038,19028,19126,19116,19098,0.067106,0,1,10
+# started on Sat Nov  8 23:44:39 2025
+
+67659189007,,dTLB-loads,25075501578,100.00,,
+138918,,dTLB-load-misses,25075501578,100.00,0.00,of all dTLB cache accesses
+./bin/run_exectime,/home/thor/hdd/benchmarks/Belcastro/human_gene2/human_gene2.mtx,18960,18918,18927,18837,19052,18939,18928,19019,18980,18928,0.067548,0,1,10
+# started on Sat Nov  8 23:45:04 2025
+
+13481,,iTLB-loads,22054723855,100.00,,
+248730,,iTLB-load-misses,22054723855,100.00,1845.04,of all iTLB cache accesses
+./bin/run_exectime,/home/thor/hdd/benchmarks/Schenk_AFE/af_shell8/af_shell8.mtx,15670,15675,15507,15557,15587,15458,15736,15580,15700,15643,0.060765,0,1,10
+# started on Sat Nov  8 23:45:26 2025
+
+5658,,page-faults,22022412597,100.00,,
+5658,,minor-faults,22022412597,100.00,,
+0,,major-faults,22022412597,100.00,,
+./bin/run_exectime,/home/thor/hdd/benchmarks/Schenk_AFE/af_shell8/af_shell8.mtx,15524,15573,15640,15672,15702,15686,15465,15551,15601,15645,0.061002,0,1,10
+# started on Sat Nov  8 23:45:48 2025
+
+84825780,,LLC-loads,22109127115,100.00,,
+66272439,,LLC-load-misses,22109127115,100.00,78.13,of all LL-cache accesses
+./bin/run_exectime,/home/thor/hdd/benchmarks/Schenk_AFE/af_shell8/af_shell8.mtx,15654,15655,15624,15864,15747,15630,15629,15719,15734,15630,0.060779,0,1,10
+# started on Sat Nov  8 23:46:11 2025
+
+68442656025,,dTLB-loads,22098502952,100.00,,
+3560742,,dTLB-load-misses,22098502952,100.00,0.01,of all dTLB cache accesses
+./bin/run_exectime,/home/thor/hdd/benchmarks/Schenk_AFE/af_shell8/af_shell8.mtx,15762,15679,15728,15820,15652,15675,15662,15639,15770,15641,0.060407,0,1,10
+# started on Sat Nov  8 23:46:33 2025
+
+9651,,iTLB-loads,29457413417,100.00,,
+560165,,iTLB-load-misses,29457413417,100.00,5804.22,of all iTLB cache accesses
+./bin/run_exectime,/home/thor/hdd/benchmarks/TSOPF/TSOPF_RS_b2383/TSOPF_RS_b2383.mtx,16753,16876,16795,16861,16752,16865,16669,16837,16743,16862,0.060226,0,1,10
+# started on Sat Nov  8 23:47:02 2025
+
+3064,,page-faults,29451376303,100.00,,
+3064,,minor-faults,29451376303,100.00,,
+0,,major-faults,29451376303,100.00,,
+./bin/run_exectime,/home/thor/hdd/benchmarks/TSOPF/TSOPF_RS_b2383/TSOPF_RS_b2383.mtx,16813,16755,16756,16791,16779,16912,16904,16768,16899,16788,0.060159,0,1,10
+# started on Sat Nov  8 23:47:32 2025
+
+79432190,,LLC-loads,29474023973,100.00,,
+58639156,,LLC-load-misses,29474023973,100.00,73.82,of all LL-cache accesses
+./bin/run_exectime,/home/thor/hdd/benchmarks/TSOPF/TSOPF_RS_b2383/TSOPF_RS_b2383.mtx,16774,16815,16814,16843,16824,16829,16820,16879,16823,16890,0.059901,0,1,10
+# started on Sat Nov  8 23:48:01 2025
+
+75746856540,,dTLB-loads,29472461152,100.00,,
+480591,,dTLB-load-misses,29472461152,100.00,0.00,of all dTLB cache accesses
+./bin/run_exectime,/home/thor/hdd/benchmarks/TSOPF/TSOPF_RS_b2383/TSOPF_RS_b2383.mtx,16855,16700,16826,16753,16750,16831,16750,16828,16819,16773,0.060484,0,1,10
+# started on Sat Nov  8 23:49:10 2025
+
+11744,,iTLB-loads,36041692206,100.00,,
+5161,,iTLB-load-misses,36041692206,100.00,43.95,of all iTLB cache accesses
+./bin/run_exectime_mlock,/home/thor/hdd/benchmarks/Belcastro/human_gene1/human_gene1.mtx,26285,26153,26181,26204,26017,26187,26288,26218,26204,26184,0.091311,0,1,10
+# started on Sat Nov  8 23:49:46 2025
+
+3304,,page-faults,36156255993,100.00,,
+3304,,minor-faults,36156255993,100.00,,
+0,,major-faults,36156255993,100.00,,
+./bin/run_exectime_mlock,/home/thor/hdd/benchmarks/Belcastro/human_gene1/human_gene1.mtx,26320,26295,26308,26256,26341,26236,26254,26278,26268,26326,0.092145,0,1,10
+# started on Sat Nov  8 23:50:22 2025
+
+2549514380,,LLC-loads,36233944315,100.00,,
+93382199,,LLC-load-misses,36233944315,100.00,3.66,of all LL-cache accesses
+./bin/run_exectime_mlock,/home/thor/hdd/benchmarks/Belcastro/human_gene1/human_gene1.mtx,26501,26487,26348,26310,26350,26405,26439,26265,26549,26346,0.091732,0,1,10
+# started on Sat Nov  8 23:50:58 2025
+
+94911934739,,dTLB-loads,36094303378,100.00,,
+166503,,dTLB-load-misses,36094303378,100.00,0.00,of all dTLB cache accesses
+./bin/run_exectime_mlock,/home/thor/hdd/benchmarks/Belcastro/human_gene1/human_gene1.mtx,26217,26219,26177,26225,26301,26251,26242,26272,26338,26306,0.091579,0,1,10
+# started on Sat Nov  8 23:51:34 2025
+
+31417,,iTLB-loads,37957583914,100.00,,
+3524,,iTLB-load-misses,37957583914,100.00,11.22,of all iTLB cache accesses
+./bin/run_exectime_mlock,/home/thor/hdd/benchmarks/Janna/Transport/Transport.mtx,20078,20207,20031,20259,20129,20133,20396,20171,20176,20057,0.07365,0,1,10
+# started on Sat Nov  8 23:52:12 2025
+
+7555,,page-faults,37993406678,100.00,,
+7555,,minor-faults,37993406678,100.00,,
+0,,major-faults,37993406678,100.00,,
+./bin/run_exectime_mlock,/home/thor/hdd/benchmarks/Janna/Transport/Transport.mtx,20177,20031,20112,20231,20099,20217,20226,20191,19970,20091,0.074108,0,1,10
+# started on Sat Nov  8 23:52:50 2025
+
+150160575,,LLC-loads,38023271465,100.00,,
+108061039,,LLC-load-misses,38023271465,100.00,71.96,of all LL-cache accesses
+./bin/run_exectime_mlock,/home/thor/hdd/benchmarks/Janna/Transport/Transport.mtx,20207,20095,20177,20158,20162,20316,20299,20330,20168,20202,0.073891,0,1,10
+# started on Sat Nov  8 23:53:28 2025
+
+113771199489,,dTLB-loads,38049240019,100.00,,
+4910770,,dTLB-load-misses,38049240019,100.00,0.00,of all dTLB cache accesses
+./bin/run_exectime_mlock,/home/thor/hdd/benchmarks/Janna/Transport/Transport.mtx,20424,20094,20179,20195,20160,20285,20236,20161,20172,20326,0.073483,0,1,10
+# started on Sat Nov  8 23:54:06 2025
+
+8298,,iTLB-loads,25123625457,100.00,,
+1624,,iTLB-load-misses,25123625457,100.00,19.57,of all iTLB cache accesses
+./bin/run_exectime_mlock,/home/thor/hdd/benchmarks/Belcastro/human_gene2/human_gene2.mtx,18967,19134,18947,19024,18944,18946,18971,18978,19067,19079,0.067083,0,1,10
+# started on Sat Nov  8 23:54:31 2025
+
+3084,,page-faults,25238774339,100.00,,
+3084,,minor-faults,25238774339,100.00,,
+0,,major-faults,25238774339,100.00,,
+./bin/run_exectime_mlock,/home/thor/hdd/benchmarks/Belcastro/human_gene2/human_gene2.mtx,19154,19060,19051,19125,19080,19170,19056,19089,19091,19055,0.067642,0,1,10
+# started on Sat Nov  8 23:54:57 2025
+
+1107551102,,LLC-loads,25294669647,100.00,,
+64637478,,LLC-load-misses,25294669647,100.00,5.84,of all LL-cache accesses
+./bin/run_exectime_mlock,/home/thor/hdd/benchmarks/Belcastro/human_gene2/human_gene2.mtx,19140,19113,19111,19132,19169,19185,19174,19106,19075,19177,0.067534,0,1,10
+# started on Sat Nov  8 23:55:22 2025
+
+67659362311,,dTLB-loads,25270654086,100.00,,
+13072,,dTLB-load-misses,25270654086,100.00,0.00,of all dTLB cache accesses
+./bin/run_exectime_mlock,/home/thor/hdd/benchmarks/Belcastro/human_gene2/human_gene2.mtx,19084,19101,19086,19087,19110,19115,19222,19146,19120,19212,0.067204,0,1,10
+# started on Sat Nov  8 23:55:47 2025
+
+12925,,iTLB-loads,22071514699,100.00,,
+8131,,iTLB-load-misses,22071514699,100.00,62.91,of all iTLB cache accesses
+./bin/run_exectime_mlock,/home/thor/hdd/benchmarks/Schenk_AFE/af_shell8/af_shell8.mtx,15592,15628,15593,15647,15625,15658,15682,15648,15763,15582,0.060841,0,1,10
+# started on Sat Nov  8 23:56:09 2025
+
+5658,,page-faults,22031218093,100.00,,
+5658,,minor-faults,22031218093,100.00,,
+0,,major-faults,22031218093,100.00,,
+./bin/run_exectime_mlock,/home/thor/hdd/benchmarks/Schenk_AFE/af_shell8/af_shell8.mtx,15631,15663,15620,15610,15557,15675,15569,15563,15644,15625,0.061387,0,1,10
+# started on Sat Nov  8 23:56:31 2025
+
+84450710,,LLC-loads,22036424006,100.00,,
+66578223,,LLC-load-misses,22036424006,100.00,78.84,of all LL-cache accesses
+./bin/run_exectime_mlock,/home/thor/hdd/benchmarks/Schenk_AFE/af_shell8/af_shell8.mtx,15673,15573,15680,15609,15624,15577,15655,15575,15645,15562,0.060238,0,1,10
+# started on Sat Nov  8 23:56:54 2025
+
+68442962890,,dTLB-loads,22040817092,100.00,,
+2921923,,dTLB-load-misses,22040817092,100.00,0.00,of all dTLB cache accesses
+./bin/run_exectime_mlock,/home/thor/hdd/benchmarks/Schenk_AFE/af_shell8/af_shell8.mtx,15575,15616,15594,15590,15688,15610,15634,15700,15564,15591,0.060581,0,1,10
+# started on Sat Nov  8 23:57:16 2025
+
+8160,,iTLB-loads,29485568357,100.00,,
+1090025,,iTLB-load-misses,29485568357,100.00,13358.15,of all iTLB cache accesses
+./bin/run_exectime_mlock,/home/thor/hdd/benchmarks/TSOPF/TSOPF_RS_b2383/TSOPF_RS_b2383.mtx,16857,16888,16867,16788,16870,16857,16883,16809,16782,16732,0.06013,0,1,10
+# started on Sat Nov  8 23:57:45 2025
+
+3572,,page-faults,29498632754,100.00,,
+3572,,minor-faults,29498632754,100.00,,
+0,,major-faults,29498632754,100.00,,
+./bin/run_exectime_mlock,/home/thor/hdd/benchmarks/TSOPF/TSOPF_RS_b2383/TSOPF_RS_b2383.mtx,16789,16814,16830,16862,16825,16786,16896,16915,16818,16841,0.060532,0,1,10
+# started on Sat Nov  8 23:58:15 2025
+
+78521001,,LLC-loads,29493981597,100.00,,
+59432151,,LLC-load-misses,29493981597,100.00,75.69,of all LL-cache accesses
+./bin/run_exectime_mlock,/home/thor/hdd/benchmarks/TSOPF/TSOPF_RS_b2383/TSOPF_RS_b2383.mtx,16821,16955,16773,16907,16828,16961,16827,16921,16937,16839,0.060327,0,1,10
+# started on Sat Nov  8 23:58:44 2025
+
+75747513453,,dTLB-loads,29503908087,100.00,,
+821520,,dTLB-load-misses,29503908087,100.00,0.00,of all dTLB cache accesses
+./bin/run_exectime_mlock,/home/thor/hdd/benchmarks/TSOPF/TSOPF_RS_b2383/TSOPF_RS_b2383.mtx,16788,16802,16869,16884,16879,16856,16845,16820,16861,16781,0.060376,0,1,10
